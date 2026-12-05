@@ -1,0 +1,6 @@
+{
+  "name": "LinkedIn Wrapped 2026",
+  "description": "Every creator gets the red carpet. Paste your LinkedIn profile link to scrape your year and download two Wrapped-style cards ready to post.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
